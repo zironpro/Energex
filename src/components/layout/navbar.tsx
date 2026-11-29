@@ -18,6 +18,8 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 
+import { NationalDayBanner } from "./national-day-banner";
+
 const NavLink = ({
 	href,
 	children,
@@ -88,11 +90,16 @@ export function Navbar() {
 
 	return (
 		<nav
-			className={`fixed top-0 right-0 left-0 z-50 transition duration-300 ease-in-out ${
-				showBg ? "bg-blue-600 py-5 shadow-sm" : "bg-transparent py-8"
+			className={`fixed top-0 right-0 left-0 z-50 transition-all duration-300 ease-in-out ${
+				showBg ? "bg-blue-600 shadow-sm" : "bg-transparent"
 			}`}
 		>
-			<div className="container mx-auto flex items-center justify-between px-6">
+			<NationalDayBanner />
+			<div
+				className={`container mx-auto flex items-center justify-between px-6 transition-all duration-300 ${
+					showBg ? "py-4" : "py-6"
+				}`}
+			>
 				{/* Left Side: Logo */}
 				<div className="flex-shrink-0">
 					<Link
