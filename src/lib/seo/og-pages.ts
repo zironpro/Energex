@@ -454,6 +454,21 @@ export const OG_PAGES: Record<string, OgEntry> = {
 				"تأجير مولدات في العين من إنرجكس — مولدات ديزل وصامتة من 15 إلى 1500 كيلو فولت أمبير للبناء والزراعة والتجارة.",
 		},
 	},
+	"/insights/best-generator-rental-in-dubai": {
+		type: "article",
+		image: "insights--best-generator-rental-in-dubai",
+		en: {
+			title:
+				"Best Generator Rental in Dubai: Reliable Power Solutions | Energex",
+			description:
+				"Looking for the best generator rental in Dubai? EnergeX supplies diesel, silent, and industrial generators from 15 kVA to 1500 kVA across every industry.",
+		},
+		ar: {
+			title: "أفضل تأجير مولدات في دبي: حلول طاقة موثوقة لكل قطاع | إنرجكس",
+			description:
+				"هل تبحث عن أفضل تأجير مولدات في دبي؟ توفر إنرجكس مولدات ديزل وصامتة وصناعية من 15 إلى 1500 ك.ف.أ مع دعم فني على مدار الساعة.",
+		},
+	},
 	"/insights/generator-rental-in-dubai": {
 		type: "article",
 		image: "insights--generator-rental-in-dubai",
