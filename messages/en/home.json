@@ -44,32 +44,64 @@
 		"sendEmail": "Send email",
 		"items": {
 			"q0": {
-				"question": "What types of power solutions do you provide?",
-				"answer": "We provide a comprehensive range of power solutions including diesel generators, hybrid power systems, and customized distribution networks for construction, events, and industrial sites."
+				"question": "Where can I find a reliable generator rental in Dubai?",
+				"answer": "Energex Equipment Rental is a generator rental company based in Al Qusais, Dubai. We supply diesel and silent generators from 15 kVA to 1500 kVA for construction sites, events, commercial buildings and industrial plants. Every rental includes delivery, installation and 24/7 technical support, so you get power quickly and it stays on for as long as your project runs."
 			},
 			"q1": {
-				"question": "Do you offer 24/7 technical support?",
-				"answer": "Yes, our expert engineering team is available 24/7 to ensure uninterrupted power supply and provide immediate assistance for any technical issues on site."
+				"question": "Do you offer generator rental in Sharjah, Ajman and across the UAE?",
+				"answer": "Yes. Energex delivers rental generators to all seven emirates: Dubai, Sharjah, Ajman, Abu Dhabi, Umm Al Quwain, Ras Al Khaimah and Fujairah, plus Al Ain. Our Al Qusais base is close to the Sharjah border, so Sharjah and Ajman sites get the same fast service as Dubai. That makes us a practical choice when you're comparing generator rental companies in Sharjah and the UAE."
 			},
 			"q2": {
-				"question": "How quickly can you deploy equipment to our site?",
-				"answer": "With our extensive fleet and strategic locations across the UAE, we can mobilize and deploy equipment rapidly, often within 24 hours for emergency requirements."
+				"question": "Is there a generator rental near me in Abu Dhabi or Al Ain?",
+				"answer": "Yes. We handle generator rental in Abu Dhabi and Al Ain with the same fleet, engineers and 24/7 support we use in Dubai. Tell us your site location, load and rental period, and we'll confirm the right unit and a delivery time. You can also contact us on WhatsApp at +971 50 233 5477 for a quick quote."
 			},
 			"q3": {
-				"question": "Can you support large-scale events?",
-				"answer": "Absolutely. We have extensive experience powering major festivals, concerts, and corporate events with reliable, synchronized backup power systems to ensure zero downtime."
+				"question": "What generator sizes are available for rent?",
+				"answer": "Our rental fleet covers 15 kVA to 1500 kVA. Popular sizes include 50 kVA, 100 kVA, 250 kVA, 500 kVA and 1000 kVA. Small generators suit shops, villas and site cabins. The 500 kVA to 1500 kVA units power large construction projects, factories, data loads and major events. If you're not sure which size you need, our engineers will size it for you at no cost."
 			},
 			"q4": {
-				"question": "Do you offer environmentally friendly power options?",
-				"answer": "Yes, we are committed to sustainability and offer hybrid power solutions, solar generators, and battery energy storage systems (BESS) to reduce carbon footprint and fuel consumption."
+				"question": "Do you have 1000 kVA and 500 kVA generators for rent?",
+				"answer": "Yes. We keep 500 kVA and 1000 kVA diesel generators ready for heavy-duty jobs such as high-rise construction, industrial plants, shutdown cover and large festivals. For loads above 1000 kVA, we can synchronise several generators to run as one supply, which also gives you backup if one unit needs servicing."
 			},
 			"q5": {
-				"question": "Are your generators soundproof?",
-				"answer": "Yes, all our generators come with custom-built acoustic enclosures to ensure minimal noise disruption, making them perfect for residential areas, events, and film sets."
+				"question": "Can I rent a 100 kW, 150 kW or 200 kW generator?",
+				"answer": "Yes. Generators are usually rated in kVA, and kW is roughly kVA × 0.8. A 100 kW load needs about a 125 kVA generator, 150 kW needs about 190 kVA, and 200 kW needs a 250 kVA unit. Send us your load in kW or amps, and we'll match it to the right kVA rating with some headroom for motor starting."
 			},
 			"q6": {
-				"question": "Do you provide fuel management services?",
-				"answer": "We offer comprehensive fuel management and delivery services. Our team monitors your fuel levels and schedules deliveries to ensure your power supply remains uninterrupted."
+				"question": "Are your rental generators single-phase or 3-phase?",
+				"answer": "Most of our rental fleet is 3-phase, which is the standard for construction sites, commercial buildings and industrial equipment in the UAE. We can also set up single-phase supply for smaller loads. Our team supplies the distribution boards, cables and connections so the power reaches your equipment safely."
+			},
+			"q7": {
+				"question": "Do you provide silent generators?",
+				"answer": "Yes. Our fleet includes soundproof, canopied silent generators for places where noise matters, such as events, hotels, hospitals, residential communities and night-time works. Silent units keep noise low enough for guests, residents and authority requirements while still delivering full rated power."
+			},
+			"q8": {
+				"question": "Do you rent generators for events in Dubai?",
+				"answer": "Yes. We provide temporary event power across Dubai and the UAE for concerts, festivals, exhibitions, conferences, weddings and outdoor activations. Event generator rental from Energex includes silent generators, cable runs, distribution boards, backup units and on-site technicians, so stages, lighting, sound and catering stay powered from setup through to the last guest leaving."
+			},
+			"q9": {
+				"question": "Can I rent a generator for a construction site?",
+				"answer": "Yes. Construction is one of our main sectors. We supply diesel generators for site cabins, tools, batching plants, hoists and tower cranes, including our 100 kVA tower crane power solution. Long-term construction rentals include planned maintenance and refuelling through our fuel management service, so the site never stops for lack of power."
+			},
+			"q10": {
+				"question": "Do you offer commercial generator rental for shops and offices?",
+				"answer": "Yes. We provide commercial generator rental for retail outlets, offices, malls, warehouses and other commercial properties. Common uses are backup during DEWA or SEWA shutdowns, power for new fit-outs before the permanent connection, and standby power for critical systems. We'll recommend a size that covers your lighting, HVAC and IT loads."
+			},
+			"q11": {
+				"question": "Do you offer emergency generator rental?",
+				"answer": "Yes. Our team is available 24/7 for emergency generator rental and breakdown cover. If a power cut, failed generator or utility shutdown stops your operations, call +971 4 575 3066 and we'll send a suitable unit as quickly as possible to restore your temporary power."
+			},
+			"q12": {
+				"question": "Can I hire a generator for a villa or a whole house?",
+				"answer": "Yes. For villas and homes, we rent compact silent generators, usually 20–60 kVA, that can run a whole house during outages, renovations or a delayed utility connection. We size the unit to your air conditioning and appliance load and handle delivery, connection and fuel, so you don't have to buy and maintain your own generator."
+			},
+			"q13": {
+				"question": "Should I choose a diesel or gas generator for industrial power?",
+				"answer": "For most industrial and temporary power rental in the UAE, diesel generators are the practical choice. They deliver high power, handle heavy motor loads well, refuel quickly and work anywhere without a gas line. Gas generators can cost less to run for continuous base-load power where piped gas is available. Our engineers can compare both options for your site."
+			},
+			"q14": {
+				"question": "How much does it cost to rent a generator in Dubai?",
+				"answer": "As the best generator rental company in the UAE, with a 99.9% uptime promise and 24/7 support, Energex keeps prices competitive and transparent. The cost depends on the generator size (kVA), the rental period (daily, weekly, monthly or long-term), your location, the fuel arrangement, and any extras you need, such as cables, distribution boards or an operator. Long-term rentals usually cost less per day. Request a quote online or call +971 4 575 3066 for a fixed price for your project."
 			}
 		}
 	},
