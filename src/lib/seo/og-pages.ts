@@ -454,6 +454,23 @@ export const OG_PAGES: Record<string, OgEntry> = {
 				"تأجير مولدات في العين من إنرجكس — مولدات ديزل وصامتة من 15 إلى 1500 كيلو فولت أمبير للبناء والزراعة والتجارة.",
 		},
 	},
+	"/insights/generator-rental-for-mining-and-remote-industrial-operations": {
+		type: "article",
+		image:
+			"insights--generator-rental-for-mining-and-remote-industrial-operations",
+		en: {
+			title:
+				"Generator Rental for Mining & Remote Industrial Operations UAE | Energex",
+			description:
+				"Explore reliable generator rental for mining and remote industrial operations. Discover flexible diesel generator solutions for demanding sites across the UAE.",
+		},
+		ar: {
+			title:
+				"تأجير المولدات لعمليات التعدين والمشاريع الصناعية النائية في الإمارات | إنرجكس",
+			description:
+				"استكشف حلول تأجير المولدات الموثوقة لعمليات التعدين والمواقع الصناعية النائية. حلول مولدات ديزل مرنة للمشاريع الشاقة في كافة أنحاء الإمارات.",
+		},
+	},
 	"/insights/best-generator-rental-in-dubai": {
 		type: "article",
 		image: "insights--best-generator-rental-in-dubai",
