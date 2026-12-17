@@ -197,6 +197,12 @@ export function ContactPage() {
 										>
 											M: +971 50 233 5477
 										</a>
+										<a
+											className="transition-colors hover:text-blue-600 hover:underline"
+											href="tel:+971504247078"
+										>
+											M: +971 50 424 7078
+										</a>
 									</span>
 								</div>
 							</div>

@@ -55,6 +55,14 @@ export function ServiceCallout({ callout, title }: ServiceCalloutProps) {
 					</a>
 
 					<a
+						className="inline-flex items-center gap-2 rounded-lg border border-white/30 bg-blue-700/80 px-5 py-3.5 font-bold text-base text-white transition-all hover:bg-blue-700 active:scale-95"
+						href="tel:+971504247078"
+					>
+						<Phone className="h-4 w-4" />
+						<span>{t("callNowAlt")}</span>
+					</a>
+
+					<a
 						className="inline-flex items-center gap-2 rounded-lg border border-emerald-400/40 bg-emerald-600 px-5 py-3.5 font-bold text-base text-white transition-all hover:bg-emerald-500 active:scale-95"
 						href={whatsappHref}
 						rel="noopener noreferrer"

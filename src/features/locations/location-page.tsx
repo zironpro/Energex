@@ -45,6 +45,23 @@ export function LocationPage({ data }: LocationPageProps) {
 		description: data.metaDescription,
 		url: `https://www.energexequip.ae${data.url}`,
 		telephone: "+97145753066",
+		contactPoint: [
+			{
+				"@type": "ContactPoint",
+				telephone: "+97145753066",
+				contactType: "customer service",
+			},
+			{
+				"@type": "ContactPoint",
+				telephone: "+971502335477",
+				contactType: "customer service",
+			},
+			{
+				"@type": "ContactPoint",
+				telephone: "+971504247078",
+				contactType: "customer service",
+			},
+		],
 		priceRange: "$$",
 		address: {
 			"@type": "PostalAddress",

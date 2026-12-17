@@ -71,6 +71,21 @@ export function LocationIntro({ data }: LocationIntroProps) {
 										})}
 									</span>
 								</a>
+								<a
+									className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-slate-50 px-6 py-3.5 font-medium text-slate-800 transition hover:border-slate-400 hover:bg-slate-100 active:scale-95"
+									href="tel:+971504247078"
+								>
+									<Phone className="h-4 w-4 text-blue-600" />
+									<span>
+										{t.rich("callAlt", {
+											num: (chunks) => (
+												<span className="inline-block" dir="ltr">
+													{chunks}
+												</span>
+											),
+										})}
+									</span>
+								</a>
 							</div>
 						</div>
 

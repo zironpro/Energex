@@ -19,6 +19,18 @@ export function buildLocationServiceJsonLd(
 			name: ORGANIZATION_LEGAL_NAME,
 			url: base,
 			telephone: "+971502335477",
+			contactPoint: [
+				{
+					"@type": "ContactPoint",
+					telephone: "+971502335477",
+					contactType: "customer service",
+				},
+				{
+					"@type": "ContactPoint",
+					telephone: "+971504247078",
+					contactType: "customer service",
+				},
+			],
 			address: {
 				"@type": "PostalAddress",
 				addressLocality: emirate,

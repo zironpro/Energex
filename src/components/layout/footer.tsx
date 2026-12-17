@@ -292,11 +292,18 @@ export function Footer() {
 										T: (+971) 4 575 3066
 									</a>
 									<a
-										className="relative block transition duration-300 before:absolute before:top-1/2 before:-left-3 before:h-[2px] before:w-0 before:-translate-y-1/2 before:bg-white before:transition before:duration-300 hover:translate-x-3 hover:text-white hover:before:w-2"
+										className="relative mb-1 block transition duration-300 before:absolute before:top-1/2 before:-left-3 before:h-[2px] before:w-0 before:-translate-y-1/2 before:bg-white before:transition before:duration-300 hover:translate-x-3 hover:text-white hover:before:w-2"
 										dir="ltr"
 										href="tel:+971502335477"
 									>
 										M: +971 50 233 5477
+									</a>
+									<a
+										className="relative block transition duration-300 before:absolute before:top-1/2 before:-left-3 before:h-[2px] before:w-0 before:-translate-y-1/2 before:bg-white before:transition before:duration-300 hover:translate-x-3 hover:text-white hover:before:w-2"
+										dir="ltr"
+										href="tel:+971504247078"
+									>
+										M: +971 50 424 7078
 									</a>
 								</div>
 							</div>

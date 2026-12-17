@@ -37,6 +37,13 @@ export function LocationCallout({ emirate }: LocationCalloutProps) {
 						>
 							+971 50 233 5477
 						</a>
+						<a
+							className="rounded-lg border border-white/30 bg-white/10 px-6 py-3 font-medium text-white transition hover:bg-white/20"
+							dir="ltr"
+							href="tel:+971504247078"
+						>
+							+971 50 424 7078
+						</a>
 					</div>
 				</div>
 			</div>

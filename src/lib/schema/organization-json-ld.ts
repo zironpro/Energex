@@ -22,6 +22,15 @@ export function buildOrganizationJsonLd(locale: string) {
 		availableLanguage: ["en", "ar"],
 	};
 
+	const secondaryContact = {
+		"@type": "ContactPoint",
+		contactType: "customer service",
+		telephone: "+971504247078",
+		email: "info@energexequip.ae",
+		areaServed: "AE",
+		availableLanguage: ["en", "ar"],
+	};
+
 	const address = {
 		"@type": "PostalAddress",
 		streetAddress: "Al Qusais Industrial Area 2, Plot No 238-0",
@@ -44,7 +53,7 @@ export function buildOrganizationJsonLd(locale: string) {
 		},
 		description: ORGANIZATION_DESCRIPTION[lang],
 		sameAs: [...ORGANIZATION_SAME_AS],
-		contactPoint: [primaryContact],
+		contactPoint: [primaryContact, secondaryContact],
 		address,
 	};
 }

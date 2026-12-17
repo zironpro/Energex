@@ -144,13 +144,29 @@ export const localBusinessJsonLd = {
 			},
 		],
 	},
-	contactPoint: {
-		"@type": "ContactPoint",
-		telephone: "+97145753066",
-		contactType: "customer service",
-		areaServed: "AE",
-		availableLanguage: ["English", "Arabic"],
-	},
+	contactPoint: [
+		{
+			"@type": "ContactPoint",
+			telephone: "+97145753066",
+			contactType: "customer service",
+			areaServed: "AE",
+			availableLanguage: ["English", "Arabic"],
+		},
+		{
+			"@type": "ContactPoint",
+			telephone: "+971502335477",
+			contactType: "customer service",
+			areaServed: "AE",
+			availableLanguage: ["English", "Arabic"],
+		},
+		{
+			"@type": "ContactPoint",
+			telephone: "+971504247078",
+			contactType: "customer service",
+			areaServed: "AE",
+			availableLanguage: ["English", "Arabic"],
+		},
+	],
 	sameAs: [
 		"https://www.google.com/maps/search/?api=1&query=Energex+Equipment+Rentals+Plot+No.+238-0+Al+Qusais+Industrial+Area+Dubai",
 	],

@@ -1,6 +1,8 @@
 "use client";
 
-import { Phone } from "lucide-react";
+import { useState } from "react";
+
+import { Phone, X } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 
@@ -16,11 +18,33 @@ const WhatsappIcon = (props: React.SVGProps<SVGSVGElement>) => (
 );
 
 export function FloatingCallButton() {
+	const [showNumbers, setShowNumbers] = useState(false);
+
 	return (
 		<div
-			className="fixed right-6 bottom-6 z-50 flex flex-col gap-4 motion-safe:animate-[floatIn_0.5s_cubic-bezier(0.175,0.885,0.32,1.275)_1s_both]"
+			className="fixed right-6 bottom-6 z-50 flex flex-col items-end gap-3 motion-safe:animate-[floatIn_0.5s_cubic-bezier(0.175,0.885,0.32,1.275)_1s_both]"
 			dir="ltr"
 		>
+			{/* Call Options Popover */}
+			{showNumbers && (
+				<div className="mb-1 flex flex-col gap-2 rounded-2xl border border-slate-200 bg-white p-2.5 shadow-2xl">
+					<a
+						className="flex items-center gap-2.5 rounded-xl px-3.5 py-2 font-semibold text-slate-800 text-sm transition-colors hover:bg-blue-50 hover:text-blue-600"
+						href="tel:+971502335477"
+					>
+						<Phone className="h-4 w-4 text-blue-600" />
+						<span>+971 50 233 5477</span>
+					</a>
+					<a
+						className="flex items-center gap-2.5 rounded-xl px-3.5 py-2 font-semibold text-slate-800 text-sm transition-colors hover:bg-blue-50 hover:text-blue-600"
+						href="tel:+971504247078"
+					>
+						<Phone className="h-4 w-4 text-blue-600" />
+						<span>+971 50 424 7078</span>
+					</a>
+				</div>
+			)}
+
 			{/* WhatsApp Button */}
 			<Link
 				aria-label="WhatsApp Us"
@@ -42,15 +66,21 @@ export function FloatingCallButton() {
 			</Link>
 
 			{/* Call Button */}
-			<Link
+			<button
+				aria-expanded={showNumbers}
 				aria-label="Call Us"
-				className="group flex items-center justify-end gap-3"
-				href="tel:+971502335477"
+				className="group flex cursor-pointer items-center justify-end gap-3"
+				onClick={() => setShowNumbers((prev) => !prev)}
+				type="button"
 			>
 				<div className="flex h-14 w-14 items-center justify-center rounded-full bg-blue-600 text-white shadow-xl transition duration-300 hover:shadow-2xl hover:shadow-blue-900/50 group-hover:-translate-y-1 group-hover:scale-105 group-hover:bg-blue-700">
-					<Phone className="h-6 w-6" />
+					{showNumbers ? (
+						<X className="h-6 w-6" />
+					) : (
+						<Phone className="h-6 w-6" />
+					)}
 				</div>
-			</Link>
+			</button>
 		</div>
 	);
 }

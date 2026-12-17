@@ -185,6 +185,14 @@ export function ProductDetailPage({ slug }: ProductDetailPageProps) {
 								</a>
 
 								<a
+									className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-6 py-3.5 font-bold text-base text-slate-900 shadow-2xs transition-all hover:border-blue-300 hover:text-blue-600"
+									href="tel:+971504247078"
+								>
+									<Phone className="h-4 w-4 text-blue-600" />
+									<span>{t("ProductDetail.callNowAlt")}</span>
+								</a>
+
+								<a
 									className="inline-flex items-center gap-2 rounded-lg border border-emerald-200 bg-emerald-50 px-6 py-3.5 font-bold text-base text-emerald-700 transition-all hover:bg-emerald-100"
 									href={whatsappHref}
 									rel="noopener noreferrer"
