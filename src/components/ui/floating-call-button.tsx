@@ -4,8 +4,6 @@ import { useEffect, useRef, useState } from "react";
 
 import { Check, Copy, Phone, X } from "lucide-react";
 
-import { Link } from "@/i18n/navigation";
-
 const WhatsappIcon = (props: React.SVGProps<SVGSVGElement>) => (
 	<svg
 		fill="currentColor"
@@ -18,31 +16,166 @@ const WhatsappIcon = (props: React.SVGProps<SVGSVGElement>) => (
 );
 
 const PHONE_NUMBERS = [
-	{ display: "+971 50 233 5477", tel: "+971502335477" },
-	{ display: "+971 50 424 7078", tel: "+971504247078" },
+	{ display: "+971 50 233 5477", tel: "+971502335477", wa: "971502335477" },
+	{ display: "+971 50 424 7078", tel: "+971504247078", wa: "971504247078" },
 ];
 
+type ActiveMenu = "whatsapp" | "call" | null;
+
+interface ContactFlyoutProps {
+	id: string;
+	title: string;
+	variant: "whatsapp" | "call";
+	isOpen: boolean;
+	copied: string | null;
+	onCopy: (tel: string) => void;
+}
+
+function ContactFlyout({
+	id,
+	title,
+	variant,
+	isOpen,
+	copied,
+	onCopy,
+}: ContactFlyoutProps) {
+	const isWhatsApp = variant === "whatsapp";
+
+	return (
+		<div
+			aria-hidden={!isOpen}
+			className={`absolute right-full bottom-0 mr-4 w-72 origin-bottom-right transition-all duration-200 ease-out motion-reduce:transition-none ${
+				isOpen
+					? "visible translate-x-0 scale-100 opacity-100"
+					: "pointer-events-none invisible translate-x-2 scale-95 opacity-0"
+			}`}
+			id={id}
+		>
+			<div className="relative overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-slate-900/10">
+				<p className="px-4 pt-3.5 pb-2 font-semibold text-slate-900 text-sm">
+					{title}
+				</p>
+
+				<ul className="px-2 pb-2">
+					{PHONE_NUMBERS.map(({ display, tel, wa }) => {
+						const copyKey = `${variant}:${tel}`;
+						const isCopied = copied === copyKey;
+						const href = isWhatsApp ? `https://wa.me/${wa}` : `tel:${tel}`;
+
+						return (
+							<li
+								className={`group/row flex items-center gap-1 rounded-xl transition-colors ${
+									isWhatsApp ? "hover:bg-green-50" : "hover:bg-blue-50"
+								}`}
+								key={copyKey}
+							>
+								<a
+									className={`flex min-w-0 flex-1 items-center gap-3 rounded-xl py-2.5 pr-2 pl-2 outline-none focus-visible:ring-2 ${
+										isWhatsApp
+											? "focus-visible:ring-green-600"
+											: "focus-visible:ring-blue-600"
+									}`}
+									href={href}
+									onClick={
+										isWhatsApp
+											? () => {
+													const win = window as unknown as {
+														dataLayer?: Record<string, unknown>[];
+													};
+													win.dataLayer = win.dataLayer || [];
+													win.dataLayer.push({
+														event: "whatsapp_click",
+														link_url: href,
+														link_location: "floating_button",
+													});
+												}
+											: undefined
+									}
+									rel={isWhatsApp ? "noopener noreferrer" : undefined}
+									tabIndex={isOpen ? 0 : -1}
+									target={isWhatsApp ? "_blank" : undefined}
+								>
+									<span
+										className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white transition-colors ${
+											isWhatsApp
+												? "bg-green-500 group-hover/row:bg-green-600"
+												: "bg-blue-600 group-hover/row:bg-blue-700"
+										}`}
+									>
+										{isWhatsApp ? (
+											<WhatsappIcon className="h-4 w-4" />
+										) : (
+											<Phone className="h-4 w-4" />
+										)}
+									</span>
+									<span className="font-semibold text-[15px] text-slate-900 tabular-nums tracking-tight">
+										{display}
+									</span>
+								</a>
+
+								<button
+									aria-label={
+										isCopied ? "Number copied" : `Copy ${display}`
+									}
+									className={`mr-1 flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full outline-none transition-colors focus-visible:ring-2 ${
+										isWhatsApp
+											? "focus-visible:ring-green-600"
+											: "focus-visible:ring-blue-600"
+									} ${
+										isCopied
+											? "bg-green-100 text-green-700"
+											: "text-slate-400 hover:bg-white hover:text-slate-700"
+									}`}
+									onClick={() => onCopy(copyKey)}
+									tabIndex={isOpen ? 0 : -1}
+									type="button"
+								>
+									{isCopied ? (
+										<Check className="h-4 w-4" />
+									) : (
+										<Copy className="h-4 w-4" />
+									)}
+								</button>
+							</li>
+						);
+					})}
+				</ul>
+
+				<span aria-live="polite" className="sr-only">
+					{copied ? "Number copied to clipboard" : ""}
+				</span>
+			</div>
+
+			{/* Pointer toward the floating button */}
+			<span
+				aria-hidden="true"
+				className="absolute right-[-5px] bottom-5 h-2.5 w-2.5 rotate-45 bg-white ring-1 ring-slate-900/10 [clip-path:polygon(100%_0,100%_100%,0_0)]"
+			/>
+		</div>
+	);
+}
+
 export function FloatingCallButton() {
-	const [showNumbers, setShowNumbers] = useState(false);
+	const [activeMenu, setActiveMenu] = useState<ActiveMenu>(null);
 	const [copied, setCopied] = useState<string | null>(null);
 	const containerRef = useRef<HTMLDivElement>(null);
 	const copyTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
 
 	useEffect(() => {
-		if (!showNumbers) return;
+		if (!activeMenu) return;
 
 		const handlePointerDown = (event: PointerEvent) => {
 			if (
 				containerRef.current &&
 				!containerRef.current.contains(event.target as Node)
 			) {
-				setShowNumbers(false);
+				setActiveMenu(null);
 			}
 		};
 
 		const handleKeyDown = (event: KeyboardEvent) => {
 			if (event.key === "Escape") {
-				setShowNumbers(false);
+				setActiveMenu(null);
 			}
 		};
 
@@ -52,7 +185,7 @@ export function FloatingCallButton() {
 			document.removeEventListener("pointerdown", handlePointerDown);
 			document.removeEventListener("keydown", handleKeyDown);
 		};
-	}, [showNumbers]);
+	}, [activeMenu]);
 
 	useEffect(() => {
 		return () => {
@@ -60,16 +193,20 @@ export function FloatingCallButton() {
 		};
 	}, []);
 
-	const copyNumber = async (tel: string) => {
+	const copyNumber = async (copyKey: string) => {
+		const tel = copyKey.split(":")[1] ?? copyKey;
 		try {
 			await navigator.clipboard.writeText(tel);
-			setCopied(tel);
+			setCopied(copyKey);
 			if (copyTimeout.current) clearTimeout(copyTimeout.current);
 			copyTimeout.current = setTimeout(() => setCopied(null), 1800);
 		} catch {
-			// Clipboard can be blocked; the number is still tappable to call.
+			// Clipboard can be blocked; the number is still tappable.
 		}
 	};
+
+	const isWhatsAppOpen = activeMenu === "whatsapp";
+	const isCallOpen = activeMenu === "call";
 
 	return (
 		<div
@@ -77,110 +214,62 @@ export function FloatingCallButton() {
 			dir="ltr"
 			ref={containerRef}
 		>
-			{/* WhatsApp Button */}
-			<Link
-				aria-label="WhatsApp Us"
-				className="group flex items-center justify-end gap-3"
-				href="https://wa.me/971502335477"
-				onClick={() => {
-					(window as any).dataLayer = (window as any).dataLayer || [];
-					(window as any).dataLayer.push({
-						event: "whatsapp_click",
-						link_url: "https://wa.me/971502335477",
-						link_location: "floating_button",
-					});
-				}}
-				target="_blank"
-			>
-				<div className="flex h-14 w-14 items-center justify-center rounded-full bg-green-500 text-white shadow-xl transition duration-300 hover:shadow-2xl hover:shadow-green-900/50 group-hover:-translate-y-1 group-hover:scale-105 group-hover:bg-green-600">
-					<WhatsappIcon className="h-7 w-7" />
-				</div>
-			</Link>
+			{/* WhatsApp Button + numbers flyout */}
+			<div className="relative">
+				<ContactFlyout
+					copied={copied}
+					id="whatsapp-numbers"
+					isOpen={isWhatsAppOpen}
+					onCopy={copyNumber}
+					title="WhatsApp us"
+					variant="whatsapp"
+				/>
+
+				<button
+					aria-controls="whatsapp-numbers"
+					aria-expanded={isWhatsAppOpen}
+					aria-label="WhatsApp Us"
+					className="group flex cursor-pointer items-center justify-end gap-3"
+					onClick={() =>
+						setActiveMenu((prev) =>
+							prev === "whatsapp" ? null : "whatsapp"
+						)
+					}
+					type="button"
+				>
+					<div className="flex h-14 w-14 items-center justify-center rounded-full bg-green-500 text-white shadow-xl transition duration-300 hover:shadow-2xl hover:shadow-green-900/50 group-hover:-translate-y-1 group-hover:scale-105 group-hover:bg-green-600">
+						{isWhatsAppOpen ? (
+							<X className="h-6 w-6" />
+						) : (
+							<WhatsappIcon className="h-7 w-7" />
+						)}
+					</div>
+				</button>
+			</div>
 
 			{/* Call Button + numbers flyout */}
 			<div className="relative">
-				{/* Flyout opens to the left of the call button, so it stays attached to it */}
-				<div
-					aria-hidden={!showNumbers}
-					className={`absolute right-full bottom-0 mr-4 w-72 origin-bottom-right transition-all duration-200 ease-out motion-reduce:transition-none ${
-						showNumbers
-							? "visible translate-x-0 scale-100 opacity-100"
-							: "invisible translate-x-2 scale-95 opacity-0"
-					}`}
+				<ContactFlyout
+					copied={copied}
 					id="call-numbers"
-				>
-					<div className="relative overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-slate-900/10">
-						<p className="px-4 pt-3.5 pb-2 font-semibold text-slate-900 text-sm">
-							Call us
-						</p>
-
-						<ul className="px-2 pb-2">
-							{PHONE_NUMBERS.map(({ display, tel }) => {
-								const isCopied = copied === tel;
-								return (
-									<li
-										className="group/row flex items-center gap-1 rounded-xl transition-colors hover:bg-blue-50"
-										key={tel}
-									>
-										<a
-											className="flex min-w-0 flex-1 items-center gap-3 rounded-xl py-2.5 pr-2 pl-2 outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
-											href={`tel:${tel}`}
-											tabIndex={showNumbers ? 0 : -1}
-										>
-											<span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-600 text-white transition-colors group-hover/row:bg-blue-700">
-												<Phone className="h-4 w-4" />
-											</span>
-											<span className="font-semibold text-[15px] text-slate-900 tabular-nums tracking-tight">
-												{display}
-											</span>
-										</a>
-
-										<button
-											aria-label={
-												isCopied ? "Number copied" : `Copy ${display}`
-											}
-											className={`mr-1 flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full outline-none transition-colors focus-visible:ring-2 focus-visible:ring-blue-600 ${
-												isCopied
-													? "bg-green-100 text-green-700"
-													: "text-slate-400 hover:bg-white hover:text-slate-700"
-											}`}
-											onClick={() => copyNumber(tel)}
-											tabIndex={showNumbers ? 0 : -1}
-											type="button"
-										>
-											{isCopied ? (
-												<Check className="h-4 w-4" />
-											) : (
-												<Copy className="h-4 w-4" />
-											)}
-										</button>
-									</li>
-								);
-							})}
-						</ul>
-
-						<span aria-live="polite" className="sr-only">
-							{copied ? "Number copied to clipboard" : ""}
-						</span>
-					</div>
-
-					{/* Pointer toward the call button */}
-					<span
-						aria-hidden="true"
-						className="absolute right-[-5px] bottom-5 h-2.5 w-2.5 rotate-45 bg-white ring-1 ring-slate-900/10 [clip-path:polygon(100%_0,100%_100%,0_0)]"
-					/>
-				</div>
+					isOpen={isCallOpen}
+					onCopy={copyNumber}
+					title="Call us"
+					variant="call"
+				/>
 
 				<button
 					aria-controls="call-numbers"
-					aria-expanded={showNumbers}
+					aria-expanded={isCallOpen}
 					aria-label="Call Us"
 					className="group flex cursor-pointer items-center justify-end gap-3"
-					onClick={() => setShowNumbers((prev) => !prev)}
+					onClick={() =>
+						setActiveMenu((prev) => (prev === "call" ? null : "call"))
+					}
 					type="button"
 				>
 					<div className="flex h-14 w-14 items-center justify-center rounded-full bg-blue-600 text-white shadow-xl transition duration-300 hover:shadow-2xl hover:shadow-blue-900/50 group-hover:-translate-y-1 group-hover:scale-105 group-hover:bg-blue-700">
-						{showNumbers ? (
+						{isCallOpen ? (
 							<X className="h-6 w-6" />
 						) : (
 							<Phone className="h-6 w-6" />
