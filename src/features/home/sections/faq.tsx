@@ -23,12 +23,12 @@ export function FAQ() {
 	const t = useTranslations("home.FAQ");
 	const faqs = getFaqs(t);
 	return (
-		<section className="overflow-hidden bg-slate-50 py-16 text-slate-900">
+		<section className="relative bg-slate-50 py-16 text-slate-900">
 			<div className="container mx-auto max-w-7xl px-6 md:px-12">
 				<div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
 					{/* Left Column */}
-					<div className="relative flex h-fit flex-col lg:sticky lg:top-24 lg:col-span-5">
-						<ScrollReveal direction="left">
+					<div className="flex flex-col lg:sticky lg:top-28 lg:col-span-5 lg:h-max lg:self-start">
+						<ScrollReveal direction="up">
 							<h2 className="mb-12 font-bold text-4xl text-blue-600 tracking-tighter md:text-5xl">
 								{t("title1")}
 								<br />
@@ -36,7 +36,7 @@ export function FAQ() {
 							</h2>
 						</ScrollReveal>
 
-						<ScrollReveal delay={0.2} direction="left">
+						<ScrollReveal delay={0.2} direction="up">
 							<div className="mt-auto rounded-lg border border-slate-200 bg-white p-8 shadow-sm">
 								<h3 className="mb-3 font-bold text-2xl text-slate-900">
 									{t("stillHaveQuestions")}
