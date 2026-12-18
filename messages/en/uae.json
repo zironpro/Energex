@@ -1,0 +1,270 @@
+{
+	"hero": {
+		"badge": "UAE-WIDE POWER FLEET • 20 kVA – 1500 kVA",
+		"h1": "Generator Rental UAE – Reliable Power Solutions for Every Industry",
+		"p1": "Reliable electricity is essential for keeping businesses, construction sites, industrial facilities and events running smoothly. Whether you need temporary power for a construction project, backup electricity for a commercial building or a dependable power supply for an industrial operation, choosing the right generator rental company is important.",
+		"p2": "Energex provides professional generator rental in UAE, offering reliable diesel and silent generator solutions for commercial, industrial and construction requirements. With generator capacities ranging from 20 kVA to 1500 kVA, we provide flexible power generator rental solutions to meet different project requirements.",
+		"p3": "Whether you are looking for <dubai>generator rental in Dubai</dubai>, <abuDhabi>generator rental in Abu Dhabi</abuDhabi>, or <sharjah>generator rental companies in Sharjah</sharjah>, Energex offers practical rental solutions with technical assistance and flexible rental periods.",
+		"ctaQuote": "Request a Quote",
+		"ctaCallPrimary": "Call +971 50 233 5477",
+		"ctaCallAlt": "Call +971 50 424 7078",
+		"stats": {
+			"capacityLabel": "Power Capacity",
+			"capacityValue": "20 – 1500 kVA",
+			"coverageLabel": "UAE Coverage",
+			"coverageValue": "All 7 Emirates + Al Ain",
+			"supportLabel": "Technical Support",
+			"supportValue": "24/7 Dispatch & Backup"
+		}
+	},
+	"servicesAcross": {
+		"badge": "Nationwide Capabilities",
+		"title": "Generator Rental Services Across the UAE",
+		"intro1": "Every business has different electricity requirements. Construction sites may need temporary power for heavy machinery, while commercial facilities require dependable backup electricity to maintain daily operations.",
+		"subtitle": "Energex offers generator rental services for:",
+		"items": [
+			"Construction and infrastructure projects.",
+			"Industrial and manufacturing facilities.",
+			"Commercial buildings and offices.",
+			"Warehouses and logistics operations.",
+			"Outdoor events, exhibitions and concerts.",
+			"Oil and gas operations.",
+			"Temporary installations and emergency power requirements."
+		],
+		"outro": "Our <solutions>generator rental solutions</solutions> are suitable for short-term projects and long-term operational requirements."
+	},
+	"dieselAndSilent": {
+		"diesel": {
+			"badge": "Heavy-Duty Performance",
+			"title": "Diesel Generator Rental UAE",
+			"intro": "Diesel generators are a practical choice for businesses requiring dependable electricity for heavy machinery, industrial equipment and commercial operations.",
+			"subtext": "Energex provides diesel generator rental in UAE, including solutions for businesses searching for diesel generator rental in Dubai and reliable generator hire in Dubai.",
+			"listTitle": "Our diesel generators are suitable for:",
+			"items": [
+				"Construction machinery and equipment.",
+				"Industrial production facilities.",
+				"Commercial buildings and offices.",
+				"Warehouses and logistics centres.",
+				"Remote project locations.",
+				"Emergency and backup electricity requirements."
+			],
+			"cta": "Explore our diesel generator rental solutions"
+		},
+		"silent": {
+			"badge": "Acoustic Enclosure (<58 dBA)",
+			"title": "Silent Generator Rental UAE",
+			"intro": "Noise control is important when generators operate near residential developments, commercial buildings, hotels, hospitals and event venues.",
+			"subtext": "Energex offers silent generator rental in UAE, providing sound-attenuated generator options for locations where reduced operating noise is required.",
+			"listTitle": "Our silent generators are suitable for:",
+			"items": [
+				"Outdoor events and exhibitions.",
+				"Hotels and hospitality facilities.",
+				"Commercial buildings and offices.",
+				"Residential developments.",
+				"Temporary installations.",
+				"Noise-sensitive project locations."
+			],
+			"outro": "Our team can help you select the right generator based on your power requirements and site conditions.",
+			"cta": "Explore our generator products"
+		}
+	},
+	"highCapacity": {
+		"badge": "High-Output Fleet",
+		"title": "1000 kVA Generator Rental and High-Capacity Power Solutions",
+		"p1": "Large industrial facilities, infrastructure projects and commercial operations often require high-capacity generators to maintain a continuous electricity supply.",
+		"p2": "Energex offers generator rental solutions with capacities ranging from 20 kVA to 1500 kVA, including options for businesses looking for 1000 kVA generator rental and other high-capacity power solutions.",
+		"listTitle": "Our generator rental options support:",
+		"items": [
+			"Heavy industrial machinery.",
+			"Large construction projects.",
+			"Manufacturing operations.",
+			"Commercial power requirements.",
+			"Infrastructure developments.",
+			"Temporary and backup power installations."
+		],
+		"outro": "Whether you require a 100 kVA generator or a high-capacity 1000 kVA generator, explore our <products>generator product range</products> to find suitable power solutions.",
+		"cta": "View 1000 kVA Generator"
+	},
+	"commercialAndEvent": {
+		"commercial": {
+			"badge": "B2B & Industrial Continuity",
+			"title": "Commercial Generator Rental and Industrial Power Solutions",
+			"intro": "Commercial buildings and industrial facilities depend on reliable electricity to maintain their operations.",
+			"subtext": "Energex provides commercial generator rental solutions for businesses requiring additional power capacity, temporary electricity or backup power.",
+			"listTitle": "Our commercial generator rental services are suitable for:",
+			"items": [
+				"Shopping malls and retail facilities.",
+				"Corporate offices and commercial buildings.",
+				"Manufacturing and industrial facilities.",
+				"Warehouses and distribution centres.",
+				"Construction companies.",
+				"Large-scale business operations."
+			],
+			"outro": "If you are looking for electric power rental or temporary power rental, Energex can help you explore suitable generator options through our <solutions>industrial power solutions</solutions>."
+		},
+		"event": {
+			"badge": "Live Events & Festivals",
+			"title": "Event Generator Rental and Event Power Rental Dubai",
+			"intro": "Events, exhibitions, concerts and outdoor functions require dependable electricity for lighting, sound systems, catering equipment and other essential installations.",
+			"subtext": "Energex provides event generator rental and event power rental in Dubai for event organisers, exhibition companies, corporate businesses and outdoor venues.",
+			"listTitle": "Our event generator rental solutions can support:",
+			"items": [
+				"Corporate events and conferences.",
+				"Exhibitions and trade shows.",
+				"Concerts and outdoor festivals.",
+				"Weddings and outdoor functions.",
+				"Temporary event installations.",
+				"Hospitality and entertainment venues."
+			],
+			"outro": "Whether you need an event generator for a small function or multiple generators for a large event, we can help you discuss suitable power requirements."
+		}
+	},
+	"durations": {
+		"title": "Temporary and Long-Term Generator Rental",
+		"intro": "Not every business needs to purchase its own generator. Renting equipment provides access to the required power capacity without the upfront investment and ongoing ownership responsibilities. Energex offers flexible generator rental arrangements.",
+		"shortTerm": {
+			"title": "Short-Term Generator Rental",
+			"description": "Suitable for outdoor events, temporary installations, planned maintenance and emergency electricity requirements."
+		},
+		"longTerm": {
+			"title": "Long-Term Generator Rental",
+			"description": "Ideal for construction projects, industrial operations and commercial facilities requiring continuous or additional power capacity."
+		},
+		"cta": "Explore our short-term and long-term generator rental solutions"
+	},
+	"emirates": {
+		"badge": "Regional Dispatch",
+		"title": "Generator Rental Across Dubai, Abu Dhabi, Sharjah and Ajman",
+		"intro": "Energex provides generator rental solutions across the UAE, supporting commercial, industrial and construction projects in different emirates.",
+		"cards": [
+			{
+				"title": "Generator Rental Dubai",
+				"description": "Looking for generator rental in Dubai? Energex provides diesel and silent generators for construction sites, commercial facilities, industrial operations and events. We also support businesses searching for generators hire in Dubai and generator hire in Dubai.",
+				"linkText": "Discover our generator rental services in Dubai",
+				"href": "/generator-rental-dubai"
+			},
+			{
+				"title": "Generator Rental Abu Dhabi",
+				"description": "We provide generator rental solutions in Abu Dhabi for construction, infrastructure, industrial and commercial requirements. Businesses looking for generators for rent in Abu Dhabi or generator on rent in Abu Dhabi can explore our dedicated service.",
+				"linkText": "Explore our generator rental services in Abu Dhabi",
+				"href": "/generator-rental-abu-dhabi"
+			},
+			{
+				"title": "Generator Rental Sharjah",
+				"description": "Energex offers generator rental in Sharjah for factories, warehouses, construction projects and commercial operations. Businesses searching for generator rental companies in Sharjah can count on rapid response from our Al Qusais hub.",
+				"linkText": "Explore our generator rental services in Sharjah",
+				"href": "/generator-rental-sharjah"
+			},
+			{
+				"title": "Generator Rental Ajman",
+				"description": "We provide temporary power and generator rental solutions in Ajman for commercial facilities, construction sites and industrial applications.",
+				"linkText": "Explore Ajman coverage",
+				"href": "/generator-rental-ajman"
+			},
+			{
+				"title": "Other UAE Locations",
+				"description": "Our generator rental services also cover Ras Al Khaimah, Fujairah, Umm Al Quwain and Al Ain with scheduled delivery and 24/7 engineering support.",
+				"linkText": "Request delivery to your Emirate",
+				"href": "/contact"
+			}
+		]
+	},
+	"selectionAndWhy": {
+		"howToChoose": {
+			"title": "How to Choose the Right Generator Rental Company in UAE?",
+			"intro": "Choosing between different generator rental companies in UAE involves more than comparing rental prices. You need suitable equipment, technical assistance and a rental arrangement that meets your operational requirements.",
+			"listTitle": "Before selecting a generator rental company, consider:",
+			"items": [
+				{
+					"label": "Generator Capacity",
+					"text": "Select a generator based on your total electrical load and starting power requirements."
+				},
+				{
+					"label": "Generator Type",
+					"text": "Decide whether diesel or silent generators are suitable for your application."
+				},
+				{
+					"label": "Rental Duration",
+					"text": "Identify whether you require short-term or long-term generator rental."
+				},
+				{
+					"label": "Site Requirements",
+					"text": "Consider installation space, ventilation, noise restrictions and accessibility."
+				},
+				{
+					"label": "Technical Support",
+					"text": "Check the availability of equipment maintenance and technical assistance."
+				}
+			],
+			"outro": "Energex helps businesses explore suitable generator rental options according to their project requirements. Learn more <company>about Energex</company> and our power rental services."
+		},
+		"whyChoose": {
+			"title": "Why Choose Energex for Generator Rental in UAE?",
+			"intro": "Choosing the right power rental partner helps maintain operational efficiency and reduce unnecessary interruptions. Energex offers:",
+			"items": [
+				{
+					"label": "Wide Generator Capacity Range",
+					"text": "Generator solutions from 20 kVA to 1500 kVA."
+				},
+				{
+					"label": "Diesel and Silent Generators",
+					"text": "Options for different commercial and industrial applications."
+				},
+				{
+					"label": "Flexible Rental Packages",
+					"text": "Short-term and long-term rental arrangements."
+				},
+				{
+					"label": "Technical Assistance",
+					"text": "Support in selecting suitable generator capacities."
+				},
+				{
+					"label": "Preventive Maintenance",
+					"text": "Equipment maintenance to support reliable performance."
+				},
+				{
+					"label": "UAE-Wide Coverage",
+					"text": "Generator rental solutions across all seven emirates and Al Ain."
+				}
+			]
+		}
+	},
+	"bottomCta": {
+		"title": "Get Reliable Generator Rental in UAE with Energex",
+		"description": "20 to 1500 kVA diesel and silent generators for construction, commercial, event, and industrial power across the UAE.",
+		"websiteLabel": "Website",
+		"emailLabel": "Email",
+		"phoneLabel": "Phone",
+		"buttonText": "Request a Quote"
+	},
+	"faq": {
+		"title": "Frequently Asked Questions",
+		"subtitle": "Answers to common questions about diesel, silent, and high-capacity generator rental across the UAE.",
+		"items": [
+			{
+				"question": "Where can I find generator rental near me in UAE?",
+				"answer": "Energex provides generator rental services across Dubai, Abu Dhabi, Sharjah, Ajman and other UAE locations. Contact our team to discuss equipment availability and your project requirements."
+			},
+			{
+				"question": "Which generator capacities are available for rent?",
+				"answer": "Energex offers generator rental solutions ranging from 20 kVA to 1500 kVA, including high-capacity options for industrial and commercial applications."
+			},
+			{
+				"question": "Do you provide 1000 kVA generator rental?",
+				"answer": "Energex offers high-capacity generator solutions, including 1000 kVA generators. Contact our team to discuss availability and your project requirements."
+			},
+			{
+				"question": "Do you provide event generator rental in Dubai?",
+				"answer": "Yes. Energex offers generator solutions for corporate events, exhibitions, concerts, outdoor functions and temporary event installations."
+			},
+			{
+				"question": "Can I rent a generator for a short-term project?",
+				"answer": "Yes. Short-term generator rental arrangements are suitable for temporary projects, outdoor events, planned maintenance and emergency power requirements."
+			},
+			{
+				"question": "How much does generator rental cost in UAE?",
+				"answer": "Generator rental costs depend on capacity, rental duration, delivery location, fuel requirements, installation and technical support. Contact Energex for a project-specific quotation."
+			}
+		]
+	}
+}

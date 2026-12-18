@@ -39,6 +39,20 @@ export const OG_PAGES: Record<string, OgEntry> = {
 				"تأجير مولدات الطاقة في دبي للبناء والفعاليات والمواقع الصناعية. مولدات ديزل عازلة للصوت، تقييم الأحمال الخبير، ودعم فني على مدار 24/7.",
 		},
 	},
+	"/generator-rental-uae": {
+		type: "website",
+		image: "generator-rental-uae",
+		en: {
+			title: "Generator Rental UAE | Diesel & Silent Generators – Energex",
+			description:
+				"Looking for generator rental in UAE? Energex offers diesel and silent generators from 20 to 1500 kVA for commercial, industrial, construction and event power needs.",
+		},
+		ar: {
+			title: "تأجير المولدات في الإمارات | مولدات ديزل وصامتة – إنرجكس",
+			description:
+				"هل تبحث عن تأجير مولدات في الإمارات؟ تقدم إنرجكس مولدات ديزل وصامتة من 20 إلى 1500 ك.ف.أ للقطاعات التجارية والصناعية والإنشائية والفعاليات.",
+		},
+	},
 	"/products": {
 		type: "website",
 		image: "products",

@@ -222,6 +222,14 @@ export function Footer() {
 							<li>
 								<Link
 									className="relative inline-block transition duration-300 before:absolute before:top-1/2 before:-left-3 before:h-[2px] before:w-0 before:-translate-y-1/2 before:bg-white before:transition before:duration-300 hover:translate-x-3 hover:text-white hover:before:w-2"
+									href="/generator-rental-uae"
+								>
+									{t("columns.solutions.uaeRental")}
+								</Link>
+							</li>
+							<li>
+								<Link
+									className="relative inline-block transition duration-300 before:absolute before:top-1/2 before:-left-3 before:h-[2px] before:w-0 before:-translate-y-1/2 before:bg-white before:transition before:duration-300 hover:translate-x-3 hover:text-white hover:before:w-2"
 									href="/solutions"
 								>
 									{t("columns.solutions.diesel")}

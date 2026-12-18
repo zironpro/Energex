@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 	addEntry("/insights", 0.8);
 	addEntry("/contact", 0.8);
 	addEntry("/terms-and-policy", 0.8);
+	addEntry("/generator-rental-uae", 0.9);
 
 	for (const page of LOCATION_PAGES) {
 		addEntry(`/${page.slug}`, 0.9);

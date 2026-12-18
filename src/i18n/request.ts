@@ -31,6 +31,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
 				.default,
 			services: (await import(`../../messages/${locale}/services.json`))
 				.default,
+			uae: (await import(`../../messages/${locale}/uae.json`)).default,
 		},
 	};
 });
